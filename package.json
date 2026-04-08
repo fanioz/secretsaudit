@@ -1,0 +1,42 @@
+{
+  "name": "secretsaudit",
+  "version": "1.0.0",
+  "description": "Zero-config CLI that scans node_modules for hardcoded secrets, API keys, tokens, and passwords",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "secretsaudit": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "secrets",
+    "scanner",
+    "node-modules",
+    "security",
+    "audit",
+    "api-keys",
+    "tokens",
+    "cli",
+    "npm",
+    "dependencies"
+  ],
+  "author": "fanioz",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
+}
